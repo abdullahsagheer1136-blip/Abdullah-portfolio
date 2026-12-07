@@ -1,0 +1,65 @@
+COMPLETE PORTFOLIO - VALIDATION
+Date: 7 December 2026
+
+TARGETED CHECKS AFTER CONTENT / ASSET MERGE
+  320 x 800: PASS
+  360 x 800: PASS
+  390 x 844: PASS
+  768 x 1024: PASS
+  1440 x 900: PASS
+  568 x 320: PASS
+
+- Root/body widths match each tested viewport.
+- No measured box/text horizontal overflow or clipped text.
+- Six supplied social links appear in both hero and footer.
+- Social/contact icons keep their dimensions; all six social icons fit
+  in one row even at 320px.
+- Social hrefs match the supplied HTML, including commented links.
+- Fiverr uses a bundled icon rather than a remote image request.
+- AS Restaurant live URL matches the verified live portfolio source.
+- AS Restaurant screenshot loads locally at its original 1905x970 size.
+- Personal Portfolio live URL matches the known public portfolio.
+- Contact email, phone, LinkedIn and WhatsApp links match supplied data.
+- No JavaScript page exceptions during these checks.
+
+CV CHECKS
+- MY CV navigates to the included resume.html viewer.
+- Complete original resume.jpg loads, 683x862 pixels.
+- Download CV saves 136,520 bytes, exactly matching the uploaded image.
+- Open full size loads the original CV image.
+- Back to portfolio returns to index.html#home.
+- One Print CV click invokes the print handler once; the printer call
+  was stubbed during testing, and no physical/PDF print was performed.
+- CV geometry also passed at 320, 390, 768 and 1440px, plus a separate
+  320px JavaScript-disabled check.
+
+PRESERVATION
+- All original visible portfolio text remains.
+- All 11 sections remain.
+- All four uploaded project cards remain; AS Restaurant adds a fifth.
+- All five uploaded image files are unchanged byte for byte.
+- Original uploaded index/style/script/resume source is in original_backup/.
+- Missing project screenshots use clearly decorative covers. Their old
+  source paths remain in HTML comments; no project screenshot is invented.
+
+PREVIOUS RESPONSIVE VERIFICATION
+The base layout had already passed 16 Chromium viewport checks from
+320px to 1920px. The main script.js remains identical to that tested
+version, whose menu, themes, counters, skill bars, native form payload,
+reduced-motion and no-JavaScript fallback checks passed. The current
+merged content was rechecked at the six sizes listed above.
+
+BOUNDARIES
+Browser checks use Chromium viewport emulation, not physical devices.
+External social service login/redirect behavior is not verified.
+No contact message was sent and no email delivery was claimed.
+AS Restaurant and the public portfolio URLs returned HTTP 200 when
+retrieved. Hospital/Car project destinations were not supplied and their
+original placeholder links remain.
+
+SOURCE HASHES - SHA256
+index.html: 1a701da4f84405d0a7f55d6dd0b367fa68e5be7c11f948642eb22211414137a3
+style.css: 3ddd36c0f339b3f88891479a5afb50eb76b7e05db06dfe9e7f28eddc490b4e45
+script.js: ca225acfa90254d24aff24ae6569d751cf94a773ed558ee10196bd7e187b4152
+resume.html: 34008aa729335ce180a168dab7c298a743c07a2f8727ba5646a06e9f69327c47
+resume.jpg: 9aea9e34256ec374b3a98312e57b8c233677619558bdd50a99b0cd42ffe2cac6
